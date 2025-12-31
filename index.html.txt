@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year Gulabo 🎉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- INTRO SCREEN -->
+  <section id="intro" class="screen active">
+    <h1 class="glow">🎆 New Year Is Coming 🎆</h1>
+    <p>Something special for <span class="name">Gulabo</span> 💖</p>
+    <button onclick="goToCountdown()">Continue</button>
+  </section>
+
+  <!-- COUNTDOWN SCREEN -->
+  <section id="countdownScreen" class="screen">
+    <h1 class="glow">Countdown to 2026</h1>
+
+    <div class="countdown">
+      <div><span id="days">00</span><small>Days</small></div>
+      <div><span id="hours">00</span><small>Hours</small></div>
+      <div><span id="minutes">00</span><small>Minutes</small></div>
+      <div><span id="seconds">00</span><small>Seconds</small></div>
+    </div>
+  </section>
+
+  <!-- FINAL SCREEN -->
+  <section id="final" class="screen">
+    <h1 class="glow big">🎉 Happy New Year 2026 🎉</h1>
+    <p class="message">
+      Wishing you joy, success, and happiness,<br>
+      <strong>Gulabo 🌸</strong>
+    </p>
+    <p class="from">✨ Made with ❤️ just for you ✨</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
